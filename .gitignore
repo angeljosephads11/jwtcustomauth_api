@@ -1,0 +1,4 @@
+.venv
+jwtauth_api/.env
+main.py
+.idea
